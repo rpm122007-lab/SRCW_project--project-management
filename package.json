@@ -1,0 +1,12 @@
+{
+  "name": "srcw-project-portal",
+  "version": "1.0.0",
+  "description": "SRCW Final-Year Project Monitoring Portal (B.Sc. Computer Science, AY 2026-2027)",
+  "main": "local-server/server.js",
+  "scripts": {
+    "start": "node local-server/server.js",
+    "test": "node tests/run-tests.js"
+  },
+  "keywords": ["SRCW", "Project Monitoring Portal", "Google Apps Script", "RBAC"],
+  "license": "MIT"
+}
